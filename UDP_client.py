@@ -1,3 +1,4 @@
+
 import socket
 
 # Create UDP socket
@@ -18,10 +19,14 @@ while True:
         break
 
     # Send message to server
-    client_socket.sendto(message.encode(), server_address)
+    client_socket.sendto(
+        message.encode(),
+        server_address
+    )
 
-    # Receive server response
+    # Receive response from server
     response, server = client_socket.recvfrom(1024)
+
     print("Server Response:", response.decode())
 
 client_socket.close()
