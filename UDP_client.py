@@ -8,7 +8,7 @@ client_socket = socket.socket(
 )
 
 # Server address
-server_address = ('127.0.0.1', 12345)
+server_address = ('127.0.0.1', 12387)
 
 print("UDP Client Started")
 
