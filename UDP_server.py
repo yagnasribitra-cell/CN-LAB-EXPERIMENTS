@@ -8,7 +8,7 @@ server_socket = socket.socket(
 )
 
 # Server IP address and port
-server_address = ('127.0.0.1', 12345)
+server_address = ('127.0.0.1', 12387)
 
 # Bind socket to the address
 server_socket.bind(server_address)
